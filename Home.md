@@ -8,7 +8,7 @@ Based on https://github.com/bboehmke/docker-pebble-dev - https://hub.docker.com/
 
     docker build -t clach04/docker-pebble-dev .
 
-NOTE if apt-get complains about items being `is not valid yet` until the future, some clock drift has occurred between Docker and the host. Restart DOcker (or entire machine), under Windows use the GUI for Linux issue:
+NOTE if apt-get complains about items being `is not valid yet` until the future, some clock drift has occurred between Docker and the host. Restart Docker (or entire machine), under Windows use the GUI for Linux issue:
 
     docker-machine restart default
 
