@@ -44,6 +44,12 @@ No config in this image so be prepared to set `.vimrc` as well as `.screenrc` as
 
     pebble transcribe "Hello, Pebble!"
 
+## Pebble resources
+
+https://github.com/aveao/PebbleArchive/ has a bunch of stuff archived. The SDK is available here (https://github.com/Leicas/Pebble-dev/blob/master/Dockerfile uses that as a download source)
+
+http://gkudelis.net/developing-for-pebble-using-docker/ - nice quick overview of Docker with Pebble dev SDK.
+
 ## Linux notes
 
 Check out `rebble.sh` in https://github.com/Spitemare/rebble-docker - makes using container easier. Windows notes above are more like a short lived virtual machine.
