@@ -15,6 +15,8 @@ NOTE if apt-get complains about items being `is not valid yet` until the future,
 
 If get errors `ValueError: ZIP does not support timestamps before 1980` or `error: ushort format requires 0 <= number <= USHRT_MAX` this is likely a filesystem hosting issue. See https://github.com/bboehmke/docker-pebble-dev/issues/6
 
+Permission denied probably means something wrong with `-v` flag, see https://github.com/Spitemare/rebble-docker/issues/5
+
 ## X11 Display
 
 If you have your machine firewall disabling auth on X server in Windows makes life very easy.
@@ -29,10 +31,19 @@ Then connect via:
 
 Use `screen` to multiplex so can run emulator and issue emulator commands like config, transcription, etc.
 
+No config in this image so be prepared to set `.vimrc` as well as `.screenrc` as well as other niceties like https://github.com/nojhan/liquidprompt
+
 ## Pebble cheat sheet
 
     pebble install --emulator aplite --logs
     pebble install --emulator basalt --logs
 
     pebble emu-app-config
+
+    pebble transcribe "Hello, Pebble!"
+
+## Linux notes
+
+Check out `rebble.sh` in https://github.com/Spitemare/rebble-docker - makes using container easier. Windows notes above are more like a short lived virtual machine.
+
 
