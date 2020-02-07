@@ -53,6 +53,9 @@ https://github.com/aveao/PebbleArchive/ has a bunch of stuff archived. The SDK i
 
 http://gkudelis.net/developing-for-pebble-using-docker/ - nice quick overview of Docker with Pebble dev SDK.
 
+https://www.reddit.com/r/pebble/comments/9i9aqy/developing_for_pebble_without_cloudpebble_windows/ has notes for Mac
+
+
 ## Linux notes
 
 Check out `rebble.sh` in https://github.com/Spitemare/rebble-docker - makes using container easier. Windows notes above are more like a short lived virtual machine.
