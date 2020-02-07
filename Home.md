@@ -24,7 +24,7 @@ Permission denied probably means something wrong with `-v` flag, see https://git
 
 https://sourceforge.net/projects/vcxsrv/ works well under Windows.
 
-If you have your machine firewall disabling auth on X server in Windows makes life very easy.
+If you have your machine firewall disabling auth on X server in Windows makes life very easy (in vcxsrv, "Disable access control").
 
 DISPLAY can be set to `host.docker.internal` (hostnames tend not to work, IP addresses do and so does Docker standard names). E.g.:
 
