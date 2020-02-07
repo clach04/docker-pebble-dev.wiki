@@ -46,7 +46,7 @@ No config in this image so be prepared to set `.vimrc` as well as `.screenrc` as
 
 ## Pebble resources
 
-https://github.com/aveao/PebbleArchive/ has a bunch of stuff archived. The SDK is available here (https://github.com/Leicas/Pebble-dev/blob/master/Dockerfile uses that as a download source)
+https://github.com/aveao/PebbleArchive/ has a bunch of stuff archived. The SDK is available here (https://github.com/Leicas/Pebble-dev/blob/master/Dockerfile uses that as a download source). https://pebble.rip/ has some of the same content.
 
 http://gkudelis.net/developing-for-pebble-using-docker/ - nice quick overview of Docker with Pebble dev SDK.
 
