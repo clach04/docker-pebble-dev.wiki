@@ -2,6 +2,7 @@ Welcome to the docker-pebble-dev wiki!
 
 A combination of pebble-dev, Docker, and Windows Docker notes.
 
+Based on https://github.com/bboehmke/docker-pebble-dev - https://hub.docker.com/r/bboehmke/pebble-dev
 
 ## Build Docker image
 
