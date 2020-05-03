@@ -1,10 +1,8 @@
-Welcome to the docker-pebble-dev wiki!
-
 A combination of pebble-dev, Docker, and Windows Docker notes.
 
 Based on 64-bit https://github.com/bboehmke/docker-pebble-dev - https://hub.docker.com/r/bboehmke/pebble-dev
 
-For 32-bit see https://gist.github.com/clach04/445b38080b672aa61572e84525805c37 (note that gist is a shell script known to work with Ubuntu 16.04 LTS, its not a Docker script).
+For 32-bit see https://gist.github.com/clach04/445b38080b672aa61572e84525805c37 (note gist is a shell script known to work with Ubuntu 16.04 LTS, it is **not** a Docker script but can be used for Docker, Vagrant, VM, real-iron).
 
 ## Build Docker image
 
